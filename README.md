@@ -13,6 +13,7 @@ Open [localhost:8000](http://localhost:8000). You can also open `dist/index.html
 ## Edit
 
 - Update the bio, news, publication entries, and links in `dist/index.html`.
+- Include the verified venue rank when mentioning a publication. Use [ICORE](https://portal.core.edu.au/) ranks `A*`, `A`, or `B` for conferences where applicable and the [SCImago](https://www.scimagojr.com/) quartile for journals, such as `Q1`. Mark standalone preprints `Unranked`.
 - Adjust layout and colors in `dist/style.css`.
 - Replace `dist/assets/didula-thavisha.jpg` to update the portrait.
 
