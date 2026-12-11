@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbfcfd">
+  <meta name="description" content="Didula Thavisha, research engineer at Choreo Labs. Research on language models for code, test-time adaptation, and spoken language understanding.">
+  <meta property="og:title" content="Didula Thavisha">
+  <meta property="og:description" content="Research, publications, and projects in language models and machine learning.">
+  <meta property="og:type" content="website">
+  <title>Didula Thavisha · Research Engineer</title>
+  <link rel="icon" type="image/jpeg" href="assets/didula-thavisha.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="home" href="#top" aria-label="Didula Thavisha, home">
+        <span class="monogram" aria-hidden="true">dt</span>
+        <span>Didula Thavisha</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="navigation">
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#background">Background</a></li>
+          <li><a class="contact-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap page-layout">
+    <aside class="profile" aria-label="Researcher profile">
+      <img class="portrait" src="assets/didula-thavisha.jpg" width="460" height="460" alt="Didula Thavisha">
+      <div class="profile-details">
+        <p class="profile-role">Research Engineer</p>
+        <p class="profile-affiliation"><a href="https://choreolabs.com/about/team/didula-samaraweera">Choreo Labs</a></p>
+        <p class="profile-location">Colombo, Sri Lanka</p>
+      </div>
+      <ul class="profile-links" aria-label="Research and social profiles">
+        <li><a href="https://scholar.google.com/citations?user=_nmt5L0AAAAJ">Google Scholar</a></li>
+        <li><a href="https://github.com/DidulaThavisha">GitHub</a></li>
+        <li><a href="https://huggingface.co/didula-wso2">Hugging Face</a></li>
+        <li><a href="https://lk.linkedin.com/in/didula-thavisha-07a7b11b2">LinkedIn</a></li>
+      </ul>
+    </aside>
+
+    <main id="main-content" tabindex="-1">
+      <section class="intro" id="about" aria-labelledby="name">
+        <h1 id="name">Didula <em>Thavisha</em></h1>
+        <p class="lead">I study how language models learn to write code for programming languages with limited training data.</p>
+        <p>At <a href="https://choreolabs.com/research">Choreo Labs</a> (formerly WSO2), I use compiler feedback and verified training examples to improve code generation in Ballerina and Julia.</p>
+        <p>I studied Electronic and Telecommunication Engineering at the University of Moratuwa. My earlier research covered open-vocabulary image segmentation and locating named entities in speech.</p>
+      </section>
+
+      <section class="content-section news-section" id="news" aria-labelledby="news-title">
+        <h2 id="news-title">News</h2>
+        <ul class="timeline news-list">
+          <li>
+            <time datetime="2026-10">Oct 2026</time>
+            <p><a href="#seg-tto">Seg-TTO</a> appeared online in <cite>Neural Networks</cite>.</p>
+          </li>
+          <li>
+            <time datetime="2026-07">Jul 2026</time>
+            <p>Posted <a href="#selective-left-shift">Selective Left-Shift</a>, a preprint on compiler-verified training data for low-resource code generation.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="content-section" id="publications" aria-labelledby="publications-title">
+        <h2 id="publications-title">Selected publications</h2>
+        <article class="publication" id="seg-tto" aria-labelledby="seg-tto-title">
+          <p class="venue"><cite>Neural Networks</cite><span>January 2027 issue</span></p>
+          <h3 id="seg-tto-title"><a href="https://doi.org/10.1016/j.neunet.2026.109689">Test-Time Optimization for Domain Adaptive Open Vocabulary Segmentation</a></h3>
+          <p class="authors">Ulindu De Silva, <strong>Didula Samaraweera</strong>, Sasini Wanigathunga, Kavindu Kariyawasam, Kanchana Ranasinghe, Muzammal Naseer, and Ranga Rodrigo</p>
+          <p>Seg-TTO adapts vision-language models to segment images in specialized domains by optimizing visual and text representations at test time.</p>
+          <ul class="resource-links" aria-label="Seg-TTO resources">
+            <li><a href="https://doi.org/10.1016/j.neunet.2026.109689">Journal article</a></li>
+            <li><a href="https://arxiv.org/abs/2501.04696">arXiv</a></li>
+            <li><a href="https://github.com/UlinduP/SegTTO">Code</a></li>
+          </ul>
+        </article>
+
+        <article class="publication" id="selective-left-shift" aria-labelledby="left-shift-title">
+          <p class="venue"><span>arXiv preprint</span><time datetime="2026-07-08">July 2026</time></p>
+          <h3 id="left-shift-title"><a href="https://arxiv.org/abs/2607.07748">Selective Left-Shift: Turning Test-Time Compute and Difficulty-based Curation into Training Data for Low-Resource Code Generation</a></h3>
+          <p class="authors"><strong>Didula Samaraweera</strong>, Anjana Supun, and Srinath Perera</p>
+          <p>We use compiler and test feedback to build verified examples offline, then train smaller models to generate code in Julia and Ballerina.</p>
+          <ul class="resource-links" aria-label="Selective Left-Shift resources">
+            <li><a href="https://arxiv.org/abs/2607.07748">arXiv</a></li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="content-section" id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+        <div class="project-grid">
+          <article class="project">
+            <h3><a href="https://huggingface.co/didula-wso2">Code models and datasets</a></h3>
+            <p>Model checkpoints and datasets from my experiments on code generation, including Gemma checkpoints for Ballerina and OCaml.</p>
+            <a class="project-resource" href="https://huggingface.co/didula-wso2">Hugging Face</a>
+          </article>
+          <article class="project">
+            <h3><a href="https://github.com/DidulaThavisha/MultiLLM_QA">Multi-LLM QA</a></h3>
+            <p>A question-answering interface that runs multiple language models on the same short-answer or multiple-choice question.</p>
+            <a class="project-resource" href="https://github.com/DidulaThavisha/MultiLLM_QA">GitHub repository</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="background" aria-labelledby="background-title">
+        <h2 id="background-title">Background</h2>
+        <ul class="timeline background-list">
+          <li>
+            <span class="timeline-label">Research</span>
+            <div><h3>Research Engineer, Choreo Labs</h3><p>AI research in Colombo, Sri Lanka.</p></div>
+          </li>
+          <li>
+            <span class="timeline-label">Industry</span>
+            <div><h3>Machine Learning Engineering Intern, Fcode Labs</h3><p>Built machine learning features for a healthcare application and explored the removal of personal information from audio.</p></div>
+          </li>
+          <li>
+            <span class="timeline-label">Education</span>
+            <div><h3>University of Moratuwa</h3><p>BSc Engineering (Hons), Electronic and Telecommunication Engineering, 2021–2025.</p></div>
+          </li>
+          <li>
+            <span class="timeline-label">Recognition</span>
+            <div><h3>IEEE Signal Processing Society VIP Cup 2023</h3><p>Team TESSERACT placed sixth globally in the ophthalmic biomarker detection competition.</p></div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="content-section contact-section" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <a class="email-link" href="mailto:didula@wso2.com">didula@wso2.com</a>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Didula Thavisha</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
