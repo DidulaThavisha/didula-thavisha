@@ -1,0 +1,570 @@
+%-------------------------
+% Resume in Latex
+% Author : Matty
+% Based on: https://github.com/jakegut/resume (which was based on https://github.com/sb2nov/resume)
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage{academicons}
+
+\usepackage{natbib}  % For citations and references
+\usepackage{lipsum}  % For generating placeholder text
+\usepackage{multicol} % For creating multiple columns
+
+
+
+\input{glyphtounicode}
+
+% -------------------- FONT --------------------
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.75in}% Default was -.5in
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Subsection formatting
+\titleformat{\subsection}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{\hspace{-.15in}}{0em}{}[\color{black}\vspace{-8pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+% -------------------- CUSTOM COMMANDS --------------------
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\setlength{\footskip}{4.08003pt}
+
+% -------------------- START OF DOCUMENT --------------------
+\begin{document}
+
+% -------------------- HEADING--------------------
+\begin{flushright}
+  \vspace{-4pt}
+  \color{gray}
+  \item
+  Last Updated on Nov 04th, 2026
+\end{flushright}
+
+\vspace{-7pt}
+
+\begin{center}
+    \textbf{\Huge \scshape Didula Samaraweera} \\ \vspace{8pt}
+    \small 
+    \aiGoogleScholar 
+    \href{https://scholar.google.com/citations?user=_nmt5L0AAAAJ&hl=en&oi=ao}{\underline{Didula Samaraweera}} $  $
+    \faIcon{linkedin}
+    \href{https://www.linkedin.com/in/didula-thavisha-07a7b11b2/}{\underline{didula-thavisha}} $  $
+    \faIcon{envelope}
+    \href{mailto:didulasamaraweera@gmail.com}
+    {\underline{didulasamaraweera@gmail.com}} $  $
+    \faIcon{phone}
+    \href{tel:+94705505337}
+    {\underline{+94 70 550 5337}}
+\end{center}
+
+% -------------------- EDUCATION --------------------
+\section{Education}
+  \resumeSubHeadingListStart
+  
+    \resumeSubheading
+      {University of Moratuwa, Sri Lanka}{Aug 2021 - June 2025}
+      {B.Sc. Engineering (Hons.) in Electronic and Telecommunication}{GPA: 3.61/4.0}
+      % {GPA: 3.54/4.0 {\href{https://drive.google.com/file/d/1Yw5C8aga4zT3B1LDc1GHBgFGRNJP5h6O/view?usp=sharing}{\faIcon{external-link-square-alt}}}}
+      
+      \resumeItemListStart
+        \resumeItem{Deep Learning for Vision, Research Project, Pattern Recognition, Introduction to Engineering Optimization, Neural Networks and Fuzzy Logic, Data Structures and Algorithms, Applied Statistics}
+      \resumeItemListEnd
+      
+      
+    \resumeSubheading
+      {St. Thomas' College, Matara.}{2011 - 2019}
+      {GCE Advanced Level - Physical Science Stream}{}
+      \resumeItemListStart
+        \resumeItem{ Combined Mathematics, Physics, Chemistry;  Z-Score: 2.5532}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {Related Coursework}{Coursera, HarvardX}
+      { }{ }
+      \vspace{-20pt}
+      \resumeItemListStart
+        \resumeItem{Generative Adversarial Networks (GANs) Specialization (DeepLearning.AI)}
+        \resumeItem{Machine Learning Specialization (DeepLearning.AI)}
+        \resumeItem{Neural Networks and Deep Learning (DeepLearning.AI)}
+        \resumeItem{Deploying TinyML (HarvardX)}
+      \resumeItemListEnd     
+  \resumeSubHeadingListEnd
+% -------------------- Experience --------------------
+\section{Experience}
+
+ \resumeSubHeadingListStart
+        \resumeProjectHeading
+        {\textbf{Research Engineer} $|$ \footnotesize\emph{Choreo Labs (formerly WSO2), Sri Lanka}}{Sep 2025 - Present}
+        \resumeItemListStart
+            \resumeItem{Research on on-policy adaptiation for SLMs on Low-resource programming Languages}
+            \resumeItem{Research on a native LSP for auto-regressive LLMs. Mainly focusing on providing the low-resource programming language syntax knowledge}
+        \resumeItemListEnd  
+
+ 
+        \resumeProjectHeading
+        {\textbf{Machine Learning Engineer - Intern} $|$ \footnotesize\emph{FCode Labs (PVT) Ltd.}}{Nov 2023 - May 2024}      
+        \resumeItemListStart
+            \resumeItem{Implemented production-ready modular Python packages(AI driven automatic PII removal from textual domain data, Text summarization, Emotion analysis and activity suggestion) following best coding practices.}
+            \resumeItem{Research Project -  A novel approach for the automatic removal of personally identifiable information (PII) directly from audio data.}
+            \resumeItemListEnd   
+
+
+        
+        \resumeProjectHeading
+        {\textbf{Visiting Instructor} $|$ \footnotesize\emph{University of Moratuwa, Sri Lanka}}{Aug 2023 - May 2024} 
+        \resumeItemListStart
+            \resumeItem{EN1094 - Laboratory Practice}
+            \resumeItem{EN2532 - Robot Design and Competition}
+        \resumeItemListEnd  
+    \resumeSubHeadingListEnd
+   
+% ----------------- PUBLICATIONS -----------------
+\section{Publications}
+%   \resumeSubHeadingListStart
+%     \resumeSubheading
+%       {\parbox[t]{0.7\textwidth}{Selective Left-Shift: Turning Test-Time Compute and Difficulty-based Curation into Training Data for Low-Resource Code Generation}}{ArXiv}
+%       {\parbox[t]{0.7\textwidth}{\underline{D Samaraweera}, A Supun, S Perera}}{Preprint}
+    
+  
+%     \resumeSubheading
+%       {\parbox[t]{0.7\textwidth}{Test-Time Optimization for Domain Adaptive Open Vocabulary Segmentation}}{Neural Networks, 2027}
+%       {\parbox[t]{0.7\textwidth}{U De Silva, \underline{D Samaraweera}, S Wanigathunga, K Kariyawasam, K Ranasinghe, M Naseer, R Rodrigo}}{Q1 Journal}
+
+    \resumeSubHeadingListStart
+        \resumeProjectHeading
+        {\textbf{Context into Weights: Self-Distillation for Teaching a Small Model a Programming}\\
+        {\textbf{Language It Cannot Write}
+         \href{https://openreview.net/forum?id=mw63qSHu1t\&referrer=\%5BAuthor+Console\%5D\%28\%2Fgroup\%3Fid\%3DICLR.cc\%2F2027\%2FConference\%2FAuthors\%23your-submissions\%29}%
+         {\faIcon{external-link-square-alt}}} $|$
+          \footnotesize\emph{Under Review at ICLR 27'}\vspace{8pt}}{OpenReview}
+        {\small{\underline{D Samaraweera}, S Perera}}
+
+
+        \resumeProjectHeading
+        {\textbf{Selective Left-Shift: Turning Test-Time Compute and Difficulty-based Curation}\\
+        {\textbf{into Training Data for Low-Resource Code Generation }{\href{https://arxiv.org/pdf/2607.07748}{\faIcon{external-link-square-alt}}}} $|$ 
+          \footnotesize\emph{Preprint}\vspace{8pt}}{ArXiv}
+        {\small{\underline{D Samaraweera}, A Supun, S Perera}}
+
+        \resumeProjectHeading
+        {\textbf{Test-Time Optimization for Domain Adaptive Open Vocabulary}\\
+        {\textbf{Segmentation }{\href{https://authors.elsevier.com/c/1nvvg3BBjKzNSr}{\faIcon{external-link-square-alt}}}} $|$ 
+          \footnotesize\emph{Q1 Journal}\vspace{8pt}}{Neural Networks 2027}
+        {\small{U De Silva, \underline{D Samaraweera}, S Wanigathunga, K Kariyawasam, K Ranasinghe, M Naseer, R Rodrigo}}
+    
+
+
+        \resumeProjectHeading
+        {\textbf{Spoken Named Entity Localization as a Dense
+ Prediction task: End-to-end Frame-Wise}\\
+ \textbf{Entity Detection {\href{https://openreview.net/pdf?id=rlu2dDSP7i}{\faIcon{external-link-square-alt}}}} $|$ 
+          \footnotesize\emph{Preprint}\vspace{8pt}}{OpenReview}
+          {\small{\underline{D Samaraweera}, S Wanigathunga, O Jayawardhana, S Perera}}
+    \resumeSubHeadingListEnd
+
+% -------------------- Awards --------------------
+\section{Awards}
+ \resumeSubHeadingListStart
+        \resumeProjectHeading
+        {\textbf{IEEE SPS Video and Image Processing Cup 2023} $|$ \footnotesize\emph{Global Rank 6}}{Sep 2023}      
+        \resumeItemListStart
+            \resumeItem{Predict the presence or absence of six different Ophthalmic bio-markers simultaneously}
+            % \resumeItem{Achieved F1 score of 0.7921}
+        \resumeItemListEnd
+        \resumeProjectHeading
+        {\textbf{Leo-Scroll} $|$ \footnotesize\emph{Most Innovative Project, Best Project Organized on behalf of the Leo Multiple District}}{Oct 2021}\\ % \vspace{-5pt}       
+        % {\textbf{Best Project Organized on behalf of the Leo Multiple District } $|$ \footnotesize\emph{Leo-Scroll}}
+        % \vspace{-8pt}
+        \resumeItemListStart
+            \resumeItem{A digital app, which gives you all project details, descriptions, posts about Leo projects of islandwide Leo clubs.}
+            % \resumeItem{UI/UX Designer, Front-End Developer and the Chairman of the Project}
+           
+            
+            % \resumeItem{Used minimal API calls, the bulk of the code was self-made logic and design}
+            % \resumeItem{Chose to restart the entire project to optimize runtime and experience}
+            %\resumeItem{Collaborated with livestreamers to get feedback and suggested features}
+            %\resumeItem{Solved problems relating to asynchronous tasks}
+            % \resumeItem{Optimized UX (User Experience) e.g. bought a simple domain name, made documentation, recorded a setup \& demo video, customization through URL arguments}
+            % \resumeItem{Published to GitHub and obsproject.com}
+        \resumeItemListEnd
+         \resumeProjectHeading
+        {\textbf{IEEEXtreame 17.0} $|$ \footnotesize\emph{World Rank 389 $|$ Country Rank 26}}{Oct 2023}      
+        \resumeItemListStart
+            \resumeItem{24-hour Programming Competition}
+            % \resumeItem{Team - Tesseract.}
+        \resumeItemListEnd
+        % \resumeProjectHeading
+        % {\textbf{IEEEXtreame 16.0} $|$ \footnotesize\emph{World Rank 874 $|$ Country Rank 61}}{Oct 2022}      
+        % \resumeItemListStart
+        %     \resumeItem{24-hour Programming Competition}
+        %     \resumeItem{Team - DS1011.}
+        % \resumeItemListEnd
+        % \resumeProjectHeading
+        % {\textbf{3rd Place $|$ COVENANT 20/21, RMMUN } $.$ \footnotesize\emph{.}}{2021}      
+        % \resumeItemListStart
+        %     \resumeItem{In recognition of outstanding performance and astounding records in presenting on Xpress pearl disaster at COVENANT 21'}
+         
+        % \resumeItemListEnd
+          
+       
+    \resumeSubHeadingListEnd
+
+
+% -------------------- SKILLS --------------------
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     
+     
+     \textbf{Programming Languages}{: Python, Javascript, C++, C\#, Dart, \LaTeX}
+     
+     \textbf{Frameworks}{: vLLM, llama.cpp, PyTorch, Tensorflow, scikit-learn, Torchtitan,  SpaCy, NLTK, NeMo, Flutter}
+     
+     \textbf{Tools}{: Unsloth, ollama, Git/GitHub, Huggingface, LangChain, Groq, Docker, SQL, NoSQL, AWS, Torchtitan(Distributed Training)}
+     
+     % \textbf{Sports}{: Swimming, Badminton }
+
+    \textbf{Languages}{: English (professional proficiency), Sinhala (native proficiency)}
+}}
+ \end{itemize}
+
+ 
+
+
+% -------------------- PROJECTS --------------------
+\section{Selected Projects}
+    
+    \resumeSubHeadingListStart
+
+        \resumeProjectHeading
+        {\textbf{Out-of-Domain Open Vocabulary Semantic Segmentation {\href{https://arxiv.org/pdf/2501.04696?}{\faIcon{external-link-square-alt}}}} $|$ \footnotesize\emph{LLM, VLM, Optimization}}{March 2025}
+        \resumeItemListStart
+            \resumeItem{A framework adapts VLMs at test-time for domain-specific open-vocabulary semantic segmentation.}
+            % \resumeItem{Test-time text feature adaptation and text attribute aggregation}
+            
+            % \resumeItem{Published to GitHub and spigotmc.org}
+        \resumeItemListEnd
+
+    
+        \resumeProjectHeading
+        {\textbf{Spoken Named Entity Localization }$|$ \footnotesize\emph{Natural Language Processing, PyTorch, Git}}{May 2025}
+        \resumeItemListStart
+            
+            \resumeItem{Developed a lighweight novel method to remove PII directly from audio without transcription}
+            % \resumeItem{Careful annotation and labeling of PII instances in the dataset (dataset preparation and preprocessing), as well as adaptation and optimization of the OpenAI Whisper model for the desired task, and implementation of postprocessing and a custom evaluation metric}
+            % \resumeItem{Optimized the model achieving superior accuracy and low latency.}
+        \resumeItemListEnd
+
+        % \resumeProjectHeading
+        % {\textbf{Multi-LLM Question Answering Engine }{\href{https://github.com/DidulaThavisha/MultiLLM_QA.git}
+        % {\faIcon{external-link-square-alt}}} $|$ Groq, RAG, LangChain, LLMs, Next.js}{December 2024} 
+        % \resumeItemListStart
+        %     \resumeItem{A ChatBot Interface utilizing Multiple LLMs to answer MCQ/Short answer type questions.}
+        % \resumeItemListEnd
+        
+        \resumeProjectHeading
+        {\textbf{Ophthalmic Biomarker Detection {\href{https://github.com/DidulaThavisha/TESSERACT.git}{\faIcon{external-link-square-alt}}}} $|$ \footnotesize\emph{Computer Vision, PyTorch, Git}}{Aug 2023}
+        \resumeItemListStart
+            \resumeItem{
+            Predict the presence or absence of six different biomarkers simultaneously on  OCT scan - 2023 IEEE VIP Cup}
+            % \resumeItem{Submitted for the 2023 IEEE SPS Video and Image Processing Cup (VIP Cup) }
+            % \resumeItem{Tested different models(ResNet, UNet, GCViT) different preprocessing techniques on the dataset}
+            
+            % \resumeItem{Used minimal API calls, the bulk of the code was self-made logic and design}
+            % \resumeItem{Chose to restart the entire project to optimize runtime and experience}
+            %\resumeItem{Collaborated with livestreamers to get feedback and suggested features}
+            %\resumeItem{Solved problems relating to asynchronous tasks}
+            % \resumeItem{Optimized UX (User Experience) e.g. bought a simple domain name, made documentation, recorded a setup \& demo video, customization through URL arguments}
+            % \resumeItem{Published to GitHub and obsproject.com}
+        \resumeItemListEnd
+
+        
+        
+        \resumeProjectHeading
+        {\textbf{TinyML approach to discriminate life-threatening VAs {\href{https://github.com/DidulaThavisha/ICCAD_1.git}{\faIcon{external-link-square-alt}}}} $|$ \footnotesize\emph{TinyML, TFlite, Git}}{Oct 2023}
+        \resumeItemListStart
+            % \resumeItem{Lightweight deep learning algorithm that can automatically discriminate life-threatening  ventricular arrhythmias}
+            \resumeItem{A lightweight algorithm submitted for the 2023 ACM/IEEE TinyML Design Contest at ICCAD }
+            %\resumeItem{Tested different models(ResNet, UNet, GCViT) different preprocessing techniques on the dataset}
+            
+            % \resumeItem{Used minimal API calls, the bulk of the code was self-made logic and design}
+            % \resumeItem{Chose to restart the entire project to optimize runtime and experience}
+            %\resumeItem{Collaborated with livestreamers to get feedback and suggested features}
+            %\resumeItem{Solved problems relating to asynchronous tasks}
+            % \resumeItem{Optimized UX (User Experience) e.g. bought a simple domain name, made documentation, recorded a setup \& demo video, customization through URL arguments}
+            % \resumeItem{Published to GitHub and obsproject.com}
+        \resumeItemListEnd
+
+        \resumeProjectHeading
+        {\textbf{Custom Transformer for Unique Name Generation {\href{https://github.com/DidulaThavisha/Transformer.git}{\faIcon{external-link-square-alt}}}} $|$ \footnotesize\emph{Fundamentals of NLP, PyTroch}}{Dec 2023}
+        \resumeItemListStart
+            \resumeItem{Transformer-based decoder designed to generate human names by predicting subsequent characters in a sequence}
+            % \resumeItem{Facilitate the pre-training and generation processes}
+            %\resumeItem{Tested different models(ResNet, UNet, GCViT) different preprocessing techniques on the dataset}           
+        \resumeItemListEnd
+
+        
+        % \resumeProjectHeading
+        % {\textbf{Diabetic Retinopathy Detection {\href{https://www.kaggle.com/didulasamaraweera/en3160-project}{\faIcon{external-link-square-alt}}}} $|$ \footnotesize\emph{Computer Vision, Deep-learning}}{Oct 2023}
+        % \resumeItemListStart
+        %     \resumeItem{Implement a deep learning model to identify signs of diabetic retinopathy in eye images}
+        %     % \resumeItem{Modified a UNet backbone to achieve expected performance}
+        %     %\resumeItem{Tested different models(ResNet, UNet, GCViT) different preprocessing techniques on the dataset}           
+        % \resumeItemListEnd
+
+        % \resumeProjectHeading
+        % {\textbf{MediBox {\href{https://wokwi.com/projects/363345088109605889}{\faIcon{external-link-square-alt}}}} $|$ \footnotesize\emph{IoT, MQTT, mosquitto, C++}}{May 2023}
+        % \resumeItemListStart
+        %     \resumeItem{Smart Medibox monitors environment, controls medicine dispenser, and syncs alarms via MQTT}
+        %     % \resumeItem{Modified a UNet backbone to achieve expected performance}
+        %     %\resumeItem{Tested different models(ResNet, UNet, GCViT) different preprocessing techniques on the dataset}           
+        % \resumeItemListEnd
+
+        
+        % \resumeProjectHeading
+        % {\textbf{Eco Defenders: Energy Clash }{\href{https://github.com/SasiniWanigathunga/SDC_Tesseract.git}
+        % {\faIcon{external-link-square-alt}}} $|$ Unity, C\#}{July 2024} 
+        % \resumeItemListStart
+        %     \resumeItem{Developed a WebGL-based Unity game with a dynamic interactive environment}
+        % \resumeItemListEnd
+
+                \resumeProjectHeading
+        {\textbf{Leo Scroll {\href{https://medium.com/@didulathavishaplus/leo-scroll-ce29f35d2530}{\faIcon{external-link-square-alt}}}} $|$ \footnotesize\emph{App Development, UI/UX Design, Flutter, Android Studio, Dart, OOP }}{Jan 2021}
+        \resumeItemListStart
+            \resumeItem{Developed a cross-platform mobile app `Leo-Scroll', Project Chairman} 
+        \resumeItemListEnd
+
+        % \resumeProjectHeading
+        % {\textbf{Hospital Waste Segregation} $|$ \footnotesize\emph{Computer Vision, Transfer Learning, YOLOv5, PyTorch}}{June 2023}
+        % \resumeItemListStart
+        %     \resumeItem{Developed to segregate 5 classes of hospital waste using the pre-trained YOLOv5 model.}
+         
+        % \resumeItemListEnd
+        
+
+
+       \resumeProjectHeading
+        {\textbf{Non-pipelined Single Stage (Cycle) CPU Design } $|$ \footnotesize\emph{Computer Architecture, FPGA, System Verilog}}{Oct 2023}
+        \resumeItemListStart
+            \resumeItem{Implement a 32 bit non-pipelined RISC-V processor using Micropramming with 3 bus structure}
+            % \resumeItem{Implement instructions covered by instruction types R, I, S and SB}
+            %\resumeItem{Tested different models(ResNet, UNet, GCViT) different preprocessing techniques on the dataset}           
+        \resumeItemListEnd
+  
+
+        
+         % \resumeProjectHeading
+        % {\textbf{Coursera Project Network} $|$ \footnotesize\emph{ PyTorch, Image Segmentation, GANs, Computer Vision }}{2023 }
+        % \resumeItemListStart
+        %     \resumeItem{Deep Learning with PyTorch: Image Segmentation {\href{https://coursera.org/share/66f0d13b0fc6de5d6bd98a80ec926098}{\faIcon{external-link-square-alt}}}}
+        %     \resumeItem{Deep Learning with PyTorch: Generative Adversarial Networks {\href{https://coursera.org/share/3da8c5dd9816400039f051d9b55b5bcb}{\faIcon{external-link-square-alt}}}}               
+        %     % \resumeItem{Published to GitHub and spigotmc.org}
+        % \resumeItemListEnd
+        %        \resumeProjectHeading
+        % {\textbf{Project Phoenix - Communication Subsystem} $|$ \footnotesize\emph{High altitude Communication(Radio) }}{Ongoing}
+        % \resumeItemListStart
+        %     \resumeItem{Phase 1 - Deploy a high altitude balloon}
+        %     \resumeItem{Phase 2 - Develop a Cube Satellite}
+        %     \resumeItem{Task is to track location and communicate with the systems }
+            
+        %     % \resumeItem{Created intended behavior by making logic complying to the extensive Spigot API in Java}
+        % \resumeItemListEnd  
+        
+
+   
+                
+            % \resumeItem{Published to GitHub and spigotmc.org}
+        
+    %      \resumeProjectHeading
+    %     {\textbf{Analog Function Generator {\href{https://medium.com/@didulathavishaplus/analog-function-generator-43a33d2a3289}{\faIcon{external-link-square-alt}}}} $|$ \footnotesize\emph{Analog Electronics, Signal Processing, Debugging, Enclosure Design}}{ 2023}
+    %     \resumeItemListStart
+    %         \resumeItem{Product has the ability to generate Sine wave, Square wave, PWM waves, Triangular wave and Saw-tooth wave}
+    %         \resumeItem{We were limited to use only Operational amplifiers, Transistors and other Passive components}
+    %         \resumeItem{Amplitude(0-20V), Frequency(20Hz-20000Hz), Duty cycle are adjustable  }
+    %         % \resumeItem{Created intended behavior by making logic complying to the extensive Spigot API in Java}
+            
+    %         % \resumeItem{Published to GitHub and spigotmc.org}
+    %     \resumeItemListEnd
+    %      \resumeProjectHeading
+    %     {\textbf{Robot Design and Competition {\href{https://github.com/DidulaThavisha/GN13Robot_design_and_Competition.git}{\faIcon{external-link-square-alt}}}} $|$ \footnotesize\emph{Mobile Robots, Robot Simulations, Arduino, WeBots, C++}}{ 2022}
+        
+    %     \resumeItemListStart
+    %         \resumeItem{We designed a Physical mobile robot which has the ability to perform simple tasks such as line following, wall following to Advanced task such as line maze solving}
+    %         \resumeItem{Simulation robot could line follow, segmented wall follow, dotted line follow, colour detect, obeject pick \& place, climb through ramps and search, identify chess pieces positions on a board and perform a checkmate}
+    %         %\resumeItem{Amplitude(0-20v), Frequency(20Hz-20000Hz), Duty cycle are adjustable  }
+    %         % \resumeItem{Created intended behavior by making logic complying to the extensive Spigot API in Java}            
+    %         % \resumeItem{Published to GitHub and spigotmc.org}
+    %     \resumeItemListEnd
+        
+    %     \resumeProjectHeading
+    %     {\textbf{FM Radio Receiver {\href{https://drive.google.com/file/d/1zbG_0THMQr-0Aoj7slF23OcRbccM951X/view?usp=sharing}{\faIcon{external-link-square-alt}}}} $|$ \footnotesize\emph{Electronic Product Design, PCB Design, Enclosure Design, Arduino}}{ 2023}
+    %     \resumeItemListStart
+    %         \resumeItem{Portable Mono FM Mini Radio Receiver with Digital Display}
+    %         \resumeItem{Support worldwide frequency band (50 -115 MHz)}
+    %         \resumeItem{Digital adaptive noise cancellation }
+
+            
+    %     \resumeItemListEnd
+    %     \resumeProjectHeading
+    %     {\textbf{Blutetooth Multiplug} $|$ \footnotesize\emph{Electronic Product Design, PCB Design, Enclosure Design, Arduino}}{ 2022}
+    %     \resumeItemListStart
+    %         \resumeItem{A Multiplug which can be switch remotely through bluetooth to provide ease of access}
+       
+            
+    %     \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+% -------------------- EXPERIENCE --------------------
+\section{Leadership Experience}
+  \resumeSubHeadingListStart
+
+        \resumeProjectHeading
+          {\textbf{IEEE Industrial Electronic Society Student Branch Chapter} $|$ \footnotesize\emph{Chairman}\vspace{8pt}}{Mar 2022 - Present}
+          % {\small{Lead STEM workshops, competitions and webinars}}
+       \vspace{-12pt}
+       %   \resumeItemListStart
+       %     \resumeItem{Vice Chairman}         {(Sep 2023 - Present)}
+       %     \resumeItem{Assistant Director - Projects}{(Sep 2022 - Sep 2023)}
+       %     \resumeItem{Team Manage - Future Innovators Challenge}
+       % \resumeItemListEnd       
+        
+
+        \resumeProjectHeading
+          {\textbf{Leo Club of University of Moratuwa (Leo District 306A2)} $|$ \footnotesize\emph{Director}\vspace{8pt}}{Jun 2022 - Jun 2023}
+          % {\small{Lead three projects under the category Wild Life and Life Below Water}} 
+          \vspace{-12pt}
+       %    \resumeItemListStart
+       %     \resumeItem{Project Sante Animoux}       
+       %     \resumeItem{Project Turtlustrate}
+       %     \resumeItem{Project Citrus}
+       % \resumeItemListEnd
+
+       \resumeProjectHeading
+          {\textbf{Professional Tutoring}\vspace{8pt} $|$ \footnotesize\emph{Tutor}\vspace{8pt}}{Nov 2019 - Aug 2023}
+          \vspace{-12pt}
+          % \small{Advanced Level Combined Mathematics and Physics, Mentoring}
+       %    \resumeItemListStart
+       %     \resumeItem{Resource person at ROBO IET}       
+       %     \resumeItem{Department mentor at EXMO 2023}
+       %     \resumeItem{}
+       % \resumeItemListEnd
+        
+        % \resumeProjectHeading
+        %   {\textbf{Matara District Engineering Professionals Association} $|$ 
+        %   \footnotesize\emph{Vice President-Scholarship Committee}\vspace{8pt}}{Aug 2020 - Presant}
+        %   {\small{Coordinate scholarships for the Engineering selected students in the district}} 
+        
+        
+        \resumeProjectHeading
+          {\textbf{Electronic Club - SLRC Branch} $|$ 
+          \footnotesize\emph{Committee Member}\vspace{8pt}}{Aug 2022 - Aug 2023}
+          % {\small{Organized Sri Lanka Robotics Challenge(SLRC) - 2023}} 
+        \resumeSubHeadingListEnd 
+
+% -------------------- REFERENCES --------------------
+\section{References}
+\vspace{-12pt}
+\begin{multicols}{2} % Start two-column layout
+\footnotesize
+  \textbf{Dr. Ranga Rodrigo} \\      
+      B.Sc. Eng. Hons. (Moratuwa), M.E.Sc. (Western, Canada), Ph.D. (Western, Canada), SMIEEE,\\
+      Senior Lecturer\\
+      Dept. of Electronic and Telecommunication,\\
+      Faculty of Engineering, University of Moratuwa,\\ Sri Lanka.\\
+      Tel: +94 71 804 5768\\
+      Email: ranga@uom.lk\\
+      \columnbreak
+      
+  %  \textbf{Dr. Sampath K. Perera} \\   
+  %     B.Sc. Eng. (Moratuwa), M.E.Sc. (Western), Ph.D. (RUB), MIEEE,\\
+  %     Senior Lecturer,\\
+  %     Dept. of Electronic and Telecommunication,\\
+  %     Faculty of Engineering, University of Moratuwa,\\ Sri Lanka.\\
+      
+  %     Tel: +94(0)705726264\\
+  %     Email: sampathk@uom.lk\\
+
+     \textbf{Dr. Srinath Perera} \\   
+      B.Sc. Eng. (Hons.) (Moratuwa), M.S. (Indiana, USA), Ph.D. (Indiana, USA)\\
+      Head of Reseach,\\
+      Choreo Labs (formerly WSO2)\\
+      Tel: +94 77 236 0902\\
+      Email: srinath@wso2.com\\
+% End two-column layout
+\end{multicols}
+
+     
+\end{document}
