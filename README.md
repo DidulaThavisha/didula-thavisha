@@ -1,4 +1,4 @@
-# Didula Thavisha’s homepage
+# Didula Samaraweera’s homepage
 
 The site is static HTML and CSS with local fonts and a portrait. The deployable files are in `dist/`.
 
